@@ -4,9 +4,20 @@
 
 | If you are… | Start here | Try this |
 | --- | --- | --- |
-| A community organizer | [Run the two-app pilot](#setup-and-usage) | See a fixture for contribution credit and a screening pass. |
+| A community organizer | [Compare the two app profiles](#what-each-app-receives) | See a fixture for contribution credit and a screening pass. |
 | A developer | [Read the pilot](src/pilot.mjs) | Trace the permission and pass through issue and redemption. |
 | A community builder | [Explore the Greenhouse beta](https://github.com/jonathanbabec5-hash/potify-holder-hub) | Compare the separate beta’s data model with this identity pilot. |
+
+### What each app receives
+
+These are the member fields printed by the [two-app pilot](src/run.mjs) after the member grants the example permissions.
+
+| App | Member fields |
+| --- | --- |
+| Greenhouse | `iss`, `sub`, `preferred_username` |
+| Event desk | `iss`, `sub` |
+
+`iss` identifies the issuer. Each app gets a different `sub` for the same member. Only the Greenhouse receives the display name. [Run the fixture](#setup-and-usage) to see the field lists and the second check-in attempt.
 
 [Complete repository directory tree](docs/DIRECTORY.md)
 
